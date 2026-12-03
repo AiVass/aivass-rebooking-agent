@@ -8,6 +8,10 @@ Built by Maria Boukhval ([AiVass](https://aivass.com)) with Claude, December 202
 
 > Bluepeak Airways, its flights, hotels and travelers are fictional sample data. Nothing is booked anywhere.
 
+## Design
+
+The page follows the AiVass Brand System v1.0: navy, cream and oxblood tokens (oxblood on light, ox-light on navy), EB Garamond for meaning and Inter for function, 4px corners, hairline frames, and the Triad mark. One flight-path hairline is the travel motif.
+
 ## The job to be done
 
 During a disruption, thousands of travelers contact the airline at the same moment. The agent's job is to get each traveler a confirmed new plan in a few turns, exactly as the airline's policy allows, and to hand the hard cases to a person with the context already written up.
@@ -108,6 +112,10 @@ Open the [live demo](https://claude.ai/artifact/5bhW1Ds8aJuFzvdLu1FDxK) while si
 - Voice channel and multilingual service (English, German, Russian, French).
 - Live hotel inventory and loyalty-tier rules.
 - Every failed or handed-off conversation from a pilot becomes a new eval case.
+
+## See also
+
+[AiVass RISE · Evidence Coach](https://claude.ai/artifact/8qaiSUmUZR1J34HsywtR2X): the same build and test method applied to an education coach for EB-1A self-petitioners.
 
 ## License
 
